@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sofianebeloucif/sofianebeloucif/main/assets/card-dark.svg?v=1">
-    <img alt="Neofetch card" src="https://raw.githubusercontent.com/sofianebeloucif/sofianebeloucif/main/assets/card-light.svg?v=1" width="760">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sofianebeloucif/sofianebeloucif/main/assets/card-dark.svg?v=1797349543">
+    <img alt="Neofetch card" src="https://raw.githubusercontent.com/sofianebeloucif/sofianebeloucif/main/assets/card-light.svg?v=1797349543" width="760">
   </picture>
 </p>
 
