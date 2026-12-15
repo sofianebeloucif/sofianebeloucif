@@ -31,10 +31,10 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://sofianebeloucif.github.io/procedural-terrain-3d/"><img src="https://raw.githubusercontent.com/sofianebeloucif/sofianebeloucif/main/assets/thumbs/procedural-terrain-3d.webp" width="100%" alt="Procedurally generated mountain terrain"></a>
-      <br><b><a href="https://github.com/sofianebeloucif/procedural-terrain-3d">Procedural Terrain Generator 3D</a></b>
-      <br>Real-time 3D terrain with a C / WebAssembly core and Three.js / GLSL rendering. Multiple biomes, animated water, dynamic sky, OBJ export.
-      <br><a href="https://sofianebeloucif.github.io/procedural-terrain-3d/">Live demo</a>
+      <a href="https://sofianebeloucif.github.io/OpenBeam/"><img src="https://raw.githubusercontent.com/sofianebeloucif/sofianebeloucif/main/assets/thumbs/openbeam.webp" width="100%" alt="Radially polarized vector beam with its field arrows in 3D"></a>
+      <br><b><a href="https://github.com/sofianebeloucif/OpenBeam">OpenBeam</a></b>
+      <br>Python library to compute and visualize structured light beams: Gaussian, vortex, vector, Bessel and two-colour chiral vector beams, with interactive 3D web viewers.
+      <br><a href="https://sofianebeloucif.github.io/OpenBeam/">Live demo</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://sofianebeloucif.github.io/Quantum-Diffraction-Simulator/"><img src="https://raw.githubusercontent.com/sofianebeloucif/sofianebeloucif/main/assets/thumbs/quantum-diffraction-simulator.webp" width="100%" alt="Double-slit diffraction pattern"></a>
