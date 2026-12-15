@@ -1,28 +1,19 @@
-# Sofiane Beloucif
-
-**MLOps / DevSecOps Engineer** &nbsp;·&nbsp; France
-
-I take machine learning systems to production and keep them running: CI/CD pipelines, hardened and reproducible infrastructure, monitoring and alerting. Computer Science Engineer with an AI background and professional experience in **medical** and **industrial** environments.
-
-<p align="left">
-  <a href="https://www.sofianebeloucif.com"><img src="https://img.shields.io/badge/Website-sofianebeloucif.com-1f6feb?style=flat-square&logo=firefox&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/sofiane-beloucif-459787253/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <a href="https://medium.com/@sofiane.beloucif.contact"><img src="https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white"></a>
-  <a href="mailto:sofiane.beloucif.contact@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"></a>
-  <a href="https://orcid.org/0009-0006-5671-1954"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white"></a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sofianebeloucif/sofianebeloucif/main/assets/card-dark.svg?v=1">
+    <img alt="Neofetch card" src="https://raw.githubusercontent.com/sofianebeloucif/sofianebeloucif/main/assets/card-light.svg?v=1" width="760">
+  </picture>
 </p>
 
-**Focus**
+<p align="center">
+  <a href="https://www.sofianebeloucif.com">sofianebeloucif.com</a> ·
+  <a href="https://www.linkedin.com/in/sofiane-beloucif-459787253/">LinkedIn</a> ·
+  <a href="https://medium.com/@sofiane.beloucif.contact">Medium</a> ·
+  <a href="mailto:sofiane.beloucif.contact@gmail.com">Email</a> ·
+  <a href="https://orcid.org/0009-0006-5671-1954">ORCID</a>
+</p>
 
-- **CI/CD for ML**: automated training, packaging, testing and deployment pipelines
-- **Reproducible infrastructure**: infrastructure as code with Nix / NixOS and Terraform
-- **Operations**: rollouts, health checks, metrics, dashboards and alerting with Prometheus / Grafana
-- **Security**: hardened NixOS builds, least-privilege access, secrets and supply-chain hygiene
-- **Lean ML**: lightweight, interpretable models that are cheap to run
-
----
-
-### Featured projects
+### Projects
 
 <table>
   <tr>
@@ -53,60 +44,3 @@ I take machine learning systems to production and keep them running: CI/CD pipel
     </td>
   </tr>
 </table>
-
-### Open source
-
-Contributing to **[Grafana](https://github.com/grafana/grafana)**, **[Grist](https://github.com/gristlabs/grist-core)** and **[Securix](https://github.com/cloud-gouv/securix)**.
-
-<p align="center">
-  <!--PRS_IMG_START--><img alt="Open-source pull requests: 8 opened, 1 merged" src="https://raw.githubusercontent.com/sofianebeloucif/sofianebeloucif/main/assets/opensource-prs.svg?v=1797301612" width="430"><!--PRS_IMG_END-->
-</p>
-
-### Research & writing
-
-- **[When Kids Radiate: Low-Resolution Thermography for Total Energy Expenditure Estimation in Pediatric Patients](https://ieeexplore.ieee.org/document/11407455)**. First author. *IEEE Open Journal of Engineering in Medicine and Biology*, 2026. [doi:10.1109/OJEMB.2026.3667036](https://doi.org/10.1109/OJEMB.2026.3667036)
-- [Generating images without neural networks: a probabilistic approach](https://medium.com/@sofiane.beloucif.contact/generating-images-without-neural-networks-a-probabilistic-approach-3a4ed5771a69). How PCA, KDE and rejection sampling replace a GAN for MNIST-style generation.
-
----
-
-### Tech
-
-**Languages** &nbsp;
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-
-**Machine learning** &nbsp;
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-
-**Containers & orchestration** &nbsp;
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-
-**Infrastructure & CI/CD** &nbsp;
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-**Monitoring** &nbsp;
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-
-**Security** &nbsp;
-![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=trivy&logoColor=white)
-![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
-
----
-
-### Currently
-
-- Building a reference MLOps project: containerised training, model serving and monitoring wired through CI/CD
-- Going deeper on Kubernetes and GitOps (ArgoCD)
-- Open to collaboration on MLOps, DevSecOps and Platform Engineering problems
-
-More at **[sofianebeloucif.com](https://www.sofianebeloucif.com)**.
